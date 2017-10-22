@@ -12,3 +12,4 @@ You are procrastinating work and have stumbled across a cats and beer game. Win 
 2. Understanding the scoreboard: How many items do you need to win the level?
 3. Collect ingredients: 
 4. Win level: Complete the level - how many tries did it take to win? Was it frustrating or easy?
+5. Try to break the game.
